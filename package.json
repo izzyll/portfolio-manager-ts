@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-manager-ts",
+  "version": "1.0.0",
+  "description": "Portfolio rebalancing module (TypeScript)",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
+  },
+  "types": "dist/index.d.ts"
+}
